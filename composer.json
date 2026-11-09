@@ -1,0 +1,16 @@
+{
+    "description": "Dashboard categories with drag and drop, server tab order and server backgrounds.",
+    "autoload": {
+        "psr-4": {
+            "DashboardLayout\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DashboardLayout\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "autoloader-suffix": "DashboardLayoutExtension"
+    }
+}
